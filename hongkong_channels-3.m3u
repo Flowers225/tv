@@ -1,0 +1,53 @@
+#EXTM3U
+
+# ===== 已测试成功：TVB =====
+#EXTINF:-1 group-title="香港TVB",翡翠台
+https://cdn.qd.je/163189/fct2
+#EXTINF:-1 group-title="香港TVB",翡翠台4K
+https://cdn.qd.je/163189/fct4k
+#EXTINF:-1 group-title="香港TVB",明珠台
+https://cdn.qd.je/163189/mzt
+#EXTINF:-1 group-title="香港TVB",TVB Plus
+https://cdn.qd.je/163189/tvbp
+#EXTINF:-1 group-title="香港TVB",无线新闻台
+https://smt.goiptv.us.ci/inews_twn/playlist.m3u8
+
+# ===== 已测试成功：其他香港频道 =====
+#EXTINF:-1 group-title="香港港台",港台电视31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 group-title="香港港台",港台电视32
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 group-title="香港港台",港台电视33
+https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
+#EXTINF:-1 group-title="香港其他",ViuTV
+http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+#EXTINF:-1 group-title="香港其他",HOY TV
+https://hoytv-live-stream.hoy.tv/ch77/index.m3u
+
+# ===== 新增候选：待测 =====
+#EXTINF:-1 group-title="香港ViuTV",ViuTVsix（待测）
+https://smt.goiptv.us.ci/viusix_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="香港HOY",HOY 76（待测）
+https://cdn.qd.je/163189/hoy76
+#EXTINF:-1 group-title="香港HOY",HOY 78（待测）
+https://cdn.qd.je/163189/hoy78
+
+#EXTINF:-1 group-title="香港港台",港台电视34（待测）
+https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
+#EXTINF:-1 group-title="香港港台",港台电视35（待测）
+https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
+#EXTINF:-1 group-title="香港港台",港台电视36（待测）
+https://rthktv36-live.akamaized.net/hls/live/2112176/RTHKTV36/master.m3u8
+
+#EXTINF:-1 group-title="香港凤凰",凤凰中文（待测）
+https://smt.goiptv.us.ci/phoenixtv_hd/playlist.m3u8
+#EXTINF:-1 group-title="香港凤凰",凤凰资讯（待测）
+https://smt.goiptv.us.ci/phoenixinfo_hd/playlist.m3u8
+#EXTINF:-1 group-title="香港凤凰",凤凰香港（待测）
+https://smt.goiptv.us.ci/hkphoenix_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="香港TVB",TVB新闻台备用（待测）
+https://tvp22.sky4k.top/index1.php
+#EXTINF:-1 group-title="香港TVB",TVB财经资讯台（待测）
+https://tvp22.sky4k.top/index2.php
